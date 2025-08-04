@@ -1,0 +1,12 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=_006d69575072222d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _006d69575072222d | /usr/bin/gzip >> ./booking.test/private/backups/20250731_180002-booking_test-database.sql.gz
+
+Backup Summary for booking.test at 2025-07-31 18:00:03.808195
+Config  : ./booking.test/private/backups/20250731_180002-booking_test-site_config_backup.json 116.0B
+Database: ./booking.test/private/backups/20250731_180002-booking_test-database.sql.gz         249.5KiB
+Backup for Site booking.test has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_006d69575072222d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _006d69575072222d | /usr/bin/gzip >> ./booking.test/private/backups/20250801_180005-booking_test-database.sql.gz
+
+Backup Summary for booking.test at 2025-08-01 18:00:08.867096
+Config  : ./booking.test/private/backups/20250801_180005-booking_test-site_config_backup.json 116.0B
+Database: ./booking.test/private/backups/20250801_180005-booking_test-database.sql.gz         257.3KiB
+Backup for Site booking.test has been successfully completed

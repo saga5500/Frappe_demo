@@ -1,0 +1,7 @@
+2025-08-01 13:31:16,556 ERROR scheduler Skipped queueing frappe.integrations.doctype.google_drive.google_drive.daily_backup because it was found in queue for booking.test
+2025-08-01 13:31:16,579 ERROR scheduler Skipped queueing frappe.social.doctype.energy_point_settings.energy_point_settings.allocate_review_points because it was found in queue for booking.test
+2025-08-01 13:31:16,602 ERROR scheduler Skipped queueing frappe.integrations.doctype.s3_backup_settings.s3_backup_settings.take_backups_monthly because it was found in queue for booking.test
+2025-08-01 13:31:16,620 ERROR scheduler Skipped queueing frappe.desk.page.backups.backups.delete_downloadable_backups because it was found in queue for booking.test
+2025-08-01 13:31:16,654 ERROR scheduler Skipped queueing frappe.oauth.delete_oauth2_data because it was found in queue for booking.test
+2025-08-01 13:31:16,673 ERROR scheduler Skipped queueing frappe.core.doctype.prepared_report.prepared_report.expire_stalled_report because it was found in queue for booking.test
+2025-08-01 13:31:16,684 ERROR scheduler Skipped queueing frappe.integrations.doctype.google_contacts.google_contacts.sync because it was found in queue for booking.test

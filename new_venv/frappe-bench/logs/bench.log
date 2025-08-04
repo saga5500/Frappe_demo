@@ -1,0 +1,92 @@
+2025-07-31 13:03:22,257 DEBUG cd frappe-bench && python3 -m venv env
+2025-07-31 13:03:27,670 DEBUG cd frappe-bench && /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-07-31 13:03:30,396 DEBUG cd frappe-bench && /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-07-31 13:03:33,785 LOG Getting frappe
+2025-07-31 13:03:33,785 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-07-31 13:03:50,781 LOG Installing frappe
+2025-07-31 13:03:50,783 DEBUG cd /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench && /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/apps/frappe 
+2025-07-31 13:06:33,837 DEBUG cd /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/apps/frappe && yarn install --check-files
+2025-07-31 13:07:02,869 DEBUG cd frappe-bench && bench build
+2025-07-31 13:07:03,062 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench build
+2025-07-31 13:07:42,251 LOG setting up backups
+2025-07-31 13:07:42,324 LOG backups were set up
+2025-07-31 13:07:42,324 INFO Bench frappe-bench initialized
+2025-07-31 13:10:24,348 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench new-site booking.test
+2025-07-31 13:17:47,720 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench new-app Rentals
+2025-07-31 13:17:47,726 LOG creating new app rentals
+2025-07-31 13:18:14,282 LOG Installing rentals
+2025-07-31 13:18:14,284 DEBUG cd /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench && /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/apps/rentals 
+2025-07-31 13:18:20,039 DEBUG bench build --app rentals
+2025-07-31 13:18:20,333 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench build --app rentals
+2025-07-31 13:19:53,700 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench list-apps
+2025-07-31 13:22:09,793 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test install-app rentals
+2025-07-31 13:22:45,895 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test install-app rentals
+2025-07-31 13:24:52,081 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test install-app Rentals
+2025-07-31 13:25:00,764 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test install-app rentals
+2025-07-31 13:25:46,714 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test install-app rentals
+2025-07-31 13:26:01,118 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench remove-app rentals
+2025-07-31 13:26:01,318 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site all list-apps --format json
+2025-07-31 13:26:02,721 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test list-apps
+2025-07-31 13:26:03,911 DEBUG cd /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench && /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/env/bin/python -m pip uninstall -y rentals
+2025-07-31 13:26:04,794 INFO App moved from apps/rentals to archived/apps/rentals-2025-07-31
+2025-07-31 13:26:15,243 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench new-app rentals
+2025-07-31 13:26:15,252 LOG creating new app rentals
+2025-07-31 13:26:44,738 LOG Installing rentals
+2025-07-31 13:26:44,739 DEBUG cd /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench && /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/saga/Desktop/Frappe-vehicle/new_venv/frappe-bench/apps/rentals 
+2025-07-31 13:26:48,077 DEBUG bench build --app rentals
+2025-07-31 13:26:48,290 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench build --app rentals
+2025-07-31 13:26:52,031 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test install-app rentals
+2025-07-31 13:28:13,101 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench start
+2025-07-31 13:28:14,040 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench serve --port 8000
+2025-07-31 13:28:14,053 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench schedule
+2025-07-31 13:28:14,118 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench worker
+2025-07-31 13:28:14,198 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench watch
+2025-07-31 13:28:37,050 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench use booking.test
+2025-07-31 13:28:42,529 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench start
+2025-07-31 13:28:43,063 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench schedule
+2025-07-31 13:28:43,092 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench serve --port 8000
+2025-07-31 13:28:43,233 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench watch
+2025-07-31 13:28:43,262 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench worker
+2025-07-31 13:30:48,224 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench set-config developer_mode 1
+2025-07-31 13:31:00,258 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench set-config clear-cache
+2025-07-31 13:31:19,824 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test set-config clear-cache
+2025-07-31 13:31:46,663 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test clear-cache
+2025-07-31 13:58:30,220 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench add-to-hosts
+2025-07-31 14:00:10,548 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench start
+2025-07-31 14:00:11,015 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench watch
+2025-07-31 14:00:11,065 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench serve --port 8000
+2025-07-31 14:00:11,129 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench worker
+2025-07-31 14:00:11,164 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench schedule
+2025-07-31 14:12:06,550 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site library.localhost list-apps
+2025-07-31 14:12:24,539 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site bookking.test list-apps
+2025-07-31 14:12:39,869 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test list-apps
+2025-07-31 14:13:13,819 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench set-config -g developer_mode true
+2025-07-31 14:13:30,899 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench start
+2025-07-31 14:13:31,604 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench watch
+2025-07-31 14:13:31,700 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench serve --port 8000
+2025-07-31 14:13:31,783 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench schedule
+2025-07-31 14:13:31,804 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench worker
+2025-07-31 17:43:54,887 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --migrate
+2025-07-31 17:44:04,984 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench migrate
+2025-07-31 17:46:29,158 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench migrate
+2025-07-31 17:48:29,418 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench migrate
+2025-07-31 17:53:58,574 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench migrate
+2025-07-31 17:54:58,780 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench migrate
+2025-07-31 17:58:10,568 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test migrate
+2025-07-31 18:00:02,174 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --verbose --site all backup
+2025-07-31 18:03:45,700 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test migrate
+2025-07-31 18:05:11,218 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test migrate
+2025-07-31 18:08:16,873 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench migrate
+2025-07-31 18:09:46,456 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench migrate
+2025-07-31 18:09:57,406 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --site booking.test migrate
+2025-08-01 13:29:07,939 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench start
+2025-08-01 13:29:09,136 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench worker
+2025-08-01 13:29:09,207 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench schedule
+2025-08-01 13:29:09,220 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench serve --port 8000
+2025-08-01 13:29:09,222 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench watch
+2025-08-01 18:00:02,853 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench --verbose --site all backup
+2025-08-04 12:12:28,465 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench start
+2025-08-04 12:12:29,300 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench serve --port 8000
+2025-08-04 12:12:29,376 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench schedule
+2025-08-04 12:12:29,422 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench watch
+2025-08-04 12:12:29,437 INFO /home/saga/Desktop/Frappe-vehicle/new_venv/bin/bench worker
